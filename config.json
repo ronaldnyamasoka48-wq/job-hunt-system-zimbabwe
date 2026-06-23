@@ -1,0 +1,215 @@
+{
+  "user": {
+    "name": "",
+    "skills": [
+      "Python",
+      "React",
+      "C++",
+      "Arduino",
+      "soldering"
+    ],
+    "education": [
+      "8 O-Levels"
+    ],
+    "target_markets": [
+      "local_employment",
+      "local_usd_contract",
+      "remote_international"
+    ]
+  },
+  "categories": {
+    "healthcare": {
+      "active": true,
+      "label": "Healthcare",
+      "roles": [
+        "Nurse",
+        "Nurse Aid",
+        "Care Giver"
+      ]
+    },
+    "web-dev": {
+      "active": true,
+      "label": "Web Development",
+      "roles": [
+        "Web Developer",
+        "Frontend Developer",
+        "Backend Developer"
+      ]
+    },
+    "mechatronics": {
+      "active": true,
+      "label": "Mechatronics",
+      "roles": [
+        "Mechatronics Engineer",
+        "Automation Engineer",
+        "Robotics Technician"
+      ]
+    },
+    "retail": {
+      "active": true,
+      "label": "Retail",
+      "roles": [
+        "Shop Assistant",
+        "Cashier",
+        "Stocker"
+      ]
+    },
+    "electronics": {
+      "active": true,
+      "label": "Electronics",
+      "roles": [
+        "Electronics Technician",
+        "IoT Engineer",
+        "Hardware Technician"
+      ]
+    },
+    "admin": {
+      "active": true,
+      "label": "Administration",
+      "roles": [
+        "Office Assistant",
+        "Receptionist",
+        "Data Entry Clerk",
+        "Secretary"
+      ]
+    },
+    "call-centre": {
+      "active": true,
+      "label": "Call Centre",
+      "roles": [
+        "Customer Service Agent",
+        "Telemarketer",
+        "Helpdesk Support"
+      ]
+    },
+    "hospitality": {
+      "active": true,
+      "label": "Hospitality",
+      "roles": [
+        "Hotel Front Desk",
+        "Housekeeping",
+        "Waitstaff",
+        "Event Assistant"
+      ]
+    },
+    "education": {
+      "active": true,
+      "label": "Education",
+      "roles": [
+        "Teaching Assistant",
+        "ECD Assistant",
+        "Tutor"
+      ]
+    },
+    "sales": {
+      "active": true,
+      "label": "Sales",
+      "roles": [
+        "Field Sales Agent",
+        "Merchandiser",
+        "Sales Representative"
+      ]
+    }
+  },
+  "zim_companies_db": {
+    "tech": [
+      {
+        "name": "Econet Wireless",
+        "industry": "Telecom/Fintech",
+        "base": "Harare"
+      },
+      {
+        "name": "Cassava Fintech",
+        "industry": "Fintech",
+        "base": "Harare"
+      },
+      {
+        "name": "Liquid Telecom",
+        "industry": "ISP/Cloud",
+        "base": "Harare"
+      },
+      {
+        "name": "ZOL Zimbabwe",
+        "industry": "ISP",
+        "base": "Harare"
+      },
+      {
+        "name": "TelOne",
+        "industry": "Telecom",
+        "base": "Harare"
+      },
+      {
+        "name": "Steward Bank",
+        "industry": "Fintech/Banking",
+        "base": "Harare"
+      },
+      {
+        "name": "NMB Bank",
+        "industry": "Banking",
+        "base": "Harare"
+      },
+      {
+        "name": "First Capital Bank",
+        "industry": "Banking",
+        "base": "Harare"
+      },
+      {
+        "name": "Old Mutual Zimbabwe",
+        "industry": "Financial Services",
+        "base": "Harare"
+      },
+      {
+        "name": "Innscor Africa",
+        "industry": "Manufacturing/Retail",
+        "base": "Harare"
+      },
+      {
+        "name": "Delta Corporation",
+        "industry": "Beverages",
+        "base": "Harare"
+      },
+      {
+        "name": "CBZ Holdings",
+        "industry": "Banking",
+        "base": "Harare"
+      },
+      {
+        "name": "Zimbabwe Stock Exchange",
+        "industry": "Finance",
+        "base": "Harare"
+      }
+    ],
+    "ngo": [
+      {
+        "name": "Higherlife Foundation",
+        "industry": "Education/Health",
+        "base": "Harare"
+      },
+      {
+        "name": "Plan International Zimbabwe",
+        "industry": "Child Welfare",
+        "base": "Harare"
+      },
+      {
+        "name": "World Vision Zimbabwe",
+        "industry": "Humanitarian",
+        "base": "Harare"
+      },
+      {
+        "name": "Oxfam Zimbabwe",
+        "industry": "Humanitarian",
+        "base": "Harare"
+      },
+      {
+        "name": "SNV Zimbabwe",
+        "industry": "Agriculture",
+        "base": "Harare"
+      },
+      {
+        "name": "Practical Action",
+        "industry": "Technology/NGO",
+        "base": "Harare"
+      }
+    ]
+  }
+}
